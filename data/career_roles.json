@@ -1,0 +1,152 @@
+[
+  {
+    "role": "Machine Learning Engineer",
+    "domain": "Artificial Intelligence & Data",
+    "skills": [
+      "python",
+      "machine learning",
+      "deep learning",
+      "pytorch",
+      "tensorflow",
+      "sql",
+      "scikit-learn",
+      "docker",
+      "mlops"
+    ],
+    "min_cgpa": 7.2,
+    "avg_salary": "$115,000 - $155,000 / \u20b912 - 24 LPA",
+    "growth": "+36% (Very High)",
+    "description": "Designs, trains, and deploys scalable predictive and generative AI models into production systems."
+  },
+  {
+    "role": "Full-Stack Software Engineer",
+    "domain": "Software Engineering",
+    "skills": [
+      "javascript",
+      "typescript",
+      "react",
+      "node.js",
+      "python",
+      "fastapi",
+      "sql",
+      "git",
+      "rest api",
+      "docker"
+    ],
+    "min_cgpa": 6.8,
+    "avg_salary": "$100,000 - $140,000 / \u20b98 - 18 LPA",
+    "growth": "+25% (High)",
+    "description": "Builds end-to-end web applications, responsive user interfaces, and resilient backend microservices."
+  },
+  {
+    "role": "Data Scientist & Analytics Specialist",
+    "domain": "Artificial Intelligence & Data",
+    "skills": [
+      "python",
+      "pandas",
+      "numpy",
+      "statistics",
+      "sql",
+      "tableau",
+      "power bi",
+      "machine learning",
+      "data visualization"
+    ],
+    "min_cgpa": 7.0,
+    "avg_salary": "$105,000 - $145,000 / \u20b910 - 20 LPA",
+    "growth": "+35% (Very High)",
+    "description": "Extracts actionable insights from complex datasets using statistical modeling, A/B testing, and ML."
+  },
+  {
+    "role": "Cloud & DevOps Engineer",
+    "domain": "Cloud & Infrastructure",
+    "skills": [
+      "aws",
+      "azure",
+      "docker",
+      "kubernetes",
+      "linux",
+      "ci/cd",
+      "terraform",
+      "python",
+      "networking"
+    ],
+    "min_cgpa": 6.5,
+    "avg_salary": "$110,000 - $148,000 / \u20b99 - 19 LPA",
+    "growth": "+28% (High)",
+    "description": "Automates cloud infrastructure, CI/CD pipelines, container orchestration, and site reliability."
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "domain": "Security & Governance",
+    "skills": [
+      "network security",
+      "linux",
+      "penetration testing",
+      "siem",
+      "python",
+      "cryptography",
+      "incident response",
+      "cloud security"
+    ],
+    "min_cgpa": 6.8,
+    "avg_salary": "$98,000 - $135,000 / \u20b98 - 17 LPA",
+    "growth": "+32% (Very High)",
+    "description": "Protects enterprise infrastructure through threat hunting, vulnerability audits, and zero-trust defense."
+  },
+  {
+    "role": "AI Product Manager",
+    "domain": "Product & Strategy",
+    "skills": [
+      "product strategy",
+      "agile",
+      "data analysis",
+      "ux research",
+      "ai fundamentals",
+      "sql",
+      "roadmapping",
+      "communication"
+    ],
+    "min_cgpa": 7.0,
+    "avg_salary": "$120,000 - $160,000 / \u20b914 - 26 LPA",
+    "growth": "+22% (High)",
+    "description": "Bridges engineering, design, and business strategy to ship high-impact AI-driven user products."
+  },
+  {
+    "role": "UI/UX & Frontend Architect",
+    "domain": "Design & Frontend",
+    "skills": [
+      "figma",
+      "html",
+      "css",
+      "javascript",
+      "react",
+      "accessibility",
+      "design systems",
+      "prototyping"
+    ],
+    "min_cgpa": 6.5,
+    "avg_salary": "$90,000 - $125,000 / \u20b97 - 15 LPA",
+    "growth": "+18% (Steady)",
+    "description": "Crafts intuitive digital interfaces, accessible design systems, and interactive user journeys."
+  },
+  {
+    "role": "Data Engineer",
+    "domain": "Artificial Intelligence & Data",
+    "skills": [
+      "python",
+      "sql",
+      "apache spark",
+      "etl",
+      "airflow",
+      "aws",
+      "snowflake",
+      "kafka",
+      "data warehousing"
+    ],
+    "min_cgpa": 7.0,
+    "avg_salary": "$112,000 - $150,000 / \u20b910 - 21 LPA",
+    "growth": "+31% (Very High)",
+    "description": "Architects high-throughput batch and streaming data pipelines powering analytics and AI platforms."
+  }
+]
