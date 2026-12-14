@@ -1,0 +1,14 @@
+{
+  "r2_score": 0.6723,
+  "mae": 0.3118,
+  "risk_accuracy": 0.925,
+  "feature_importances": {
+    "attendance_pct": 0.1475,
+    "study_hours_weekly": 0.1333,
+    "previous_gpa": 0.5654,
+    "assignments_completed_pct": 0.0643,
+    "extracurricular_score": 0.0253,
+    "backlogs": 0.0642
+  },
+  "n_samples": 600
+}
